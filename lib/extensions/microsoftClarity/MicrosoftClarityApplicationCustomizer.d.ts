@@ -1,9 +1,14 @@
 import { BaseApplicationCustomizer } from '@microsoft/sp-application-base';
-export interface IMicrosoftClarityApplicationCustomizerProperties {
-    clarityID: string;
+export interface IUsageLoggerFredApplicationCustomizerProperties {
+    LoggingSiteUrl?: string;
+    ListTitle: string;
+    ThrottleMs?: number;
 }
-/** A Custom Action which can be run during execution of a Client Side Application */
-export default class MicrosoftClarityApplicationCustomizer extends BaseApplicationCustomizer<IMicrosoftClarityApplicationCustomizerProperties> {
+export default class UsageLoggerFredApplicationCustomizer extends BaseApplicationCustomizer<IUsageLoggerFredApplicationCustomizerProperties> {
     onInit(): Promise<void>;
+    private _getClientInfo;
+    private _ensureSessionId;
+    private _isHomePage;
+    private _addItem;
 }
 //# sourceMappingURL=MicrosoftClarityApplicationCustomizer.d.ts.map

@@ -1,8 +1,8 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
   "solution": {
-    "name": "clarity-client-side-solution",
-    "id": "3bdc9333-07a6-4aef-93bd-20032da0061c",
+    "name": "Fred-Prod-Usage-clarity-client-side-solution",
+    "id": "ba02833e-6320-4722-853a-223260956623",
     "version": "1.1.0.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
@@ -41,6 +41,6 @@
     }
   },
   "paths": {
-    "zippedPackage": "solution/clarity.sppkg"
+    "zippedPackage": "solution/fred-usage-clarity.sppkg"
   }
 }

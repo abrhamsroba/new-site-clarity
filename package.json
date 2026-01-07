@@ -26,5 +26,20 @@
     "eslint": "8.7.0",
     "gulp": "4.0.2",
     "typescript": "4.5.5"
-  }
+  },
+  "types": "./lib/index.d.ts",
+  "description": "Creating engagement and measuring the success of any intranet is always a challenge, tools like Azure Application Insights and Google Analytics give you the usage metrics and now you can complement this information with Microsoft Clarity the new user behavior analytics tool.",
+  "directories": {
+    "lib": "lib"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaoferreira/microsoftclarity.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joaoferreira/microsoftclarity/issues"
+  },
+  "homepage": "https://github.com/joaoferreira/microsoftclarity#readme"
 }
