@@ -75,3 +75,4 @@ Finally, if you have an idea for improvement, [make a suggestion](https://github
 
 <img src="https://pnptelemetry.azurewebsites.net/sp-dev-fx-extensions/samples/js-application-microsoft-clarity" />"# Site-usage" 
 "# Site-usage" 
+"# Fred-site-usage-" 
